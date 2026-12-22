@@ -9,7 +9,7 @@
     "build": "react-router build",
     "preview": "bun run build && vercel dev",
     "check": "bun run lint && bun run format:check && bun run typecheck",
-    "lint": "oxlint",
+    "lint": "bun lint --no-script --threads=4",
     "format": "bun fmt --no-script",
     "format:check": "bun fmt --no-script --check",
     "typecheck": "react-router typegen && tsc --noEmit",
