@@ -2,7 +2,7 @@
 
 React Router starter by [darkroom.engineering](https://darkroom.engineering).
 
-**Stack**: React Router 7 (SSR), React 19, TypeScript (strict), Tailwind v4 + CSS Modules + Lightning CSS, Vite 8, Bun, Oxlint/Oxfmt.
+**Stack**: React Router 7 (SSR), React 19, TypeScript (strict), Tailwind v4 + CSS Modules + Lightning CSS, Vite 8, Bun (`bun lint` and `bun fmt` on the oxlint and oxfmt configs).
 
 ## File Structure
 
@@ -163,11 +163,13 @@ Providers wrap. Standalone components return null and set global state.
 ```bash
 bun dev              # Dev server
 bun run build        # Production build
-bun run check        # Lint + format + typecheck
-bun run lint         # Oxlint
-bun run format       # Oxfmt
+bun run check        # Lint + format check + typecheck (writes nothing)
+bun run lint         # Bun's linter on oxlint.config.ts, type-aware
+bun run format       # Bun's formatter on oxfmt.config.ts, writes in place
 bun run typecheck    # TypeScript check
 ```
+
+The `oxlint`, `oxfmt` and `oxlint-tsgolint` packages are for the oxc editor extension.
 
 ## Git
 
