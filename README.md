@@ -26,7 +26,7 @@ bun dev
 | Framework | React Router 7 (SSR), React 19, TypeScript      |
 | Styling   | Tailwind CSS v4, CSS Modules, Lightning CSS     |
 | Optional  | React Three Fiber, Anime.js, Theatre.js, Sanity |
-| Tooling   | Vite 8, Bun, Oxlint, Oxfmt                      |
+| Tooling   | Vite 8, Bun (runtime, linter, formatter)        |
 | Env       | t3-env, Valibot                                 |
 
 ## Project Structure
@@ -47,9 +47,9 @@ webgl/                  # 3D graphics system (R3F)
 ```bash
 bun dev              # Dev server
 bun run build        # Production build
-bun run check        # Lint + format + typecheck
-bun run lint         # Oxlint
-bun run format       # Oxfmt
+bun run check        # Lint + format check + typecheck
+bun run lint         # Bun's linter
+bun run format       # Bun's formatter, writes in place
 bun run typecheck    # TypeScript check
 ```
 

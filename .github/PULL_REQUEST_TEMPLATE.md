@@ -8,6 +8,6 @@
 
 ## Checklist
 
-- [ ] `bun run check` passes (biome + typecheck + tests)
+- [ ] `bun run check` passes (lint + format + typecheck)
 - [ ] Tested locally in dev mode
 - [ ] No breaking changes (or documented in summary)
